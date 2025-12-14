@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>JavaScript Exercise</title>
+</head>
+<body>
+
+	<h3>Question 1</h3>
+	<p id="content1">Welcome to my page</p>
+	<button type="button" onclick=' document.getElementById("content1").innerHTML="I love to learn web design"'>Click me!</button>
+
+	<h3>Question 2</h3>
+	<p id="style1">Hello! Welcome to Faculty of Information Management</p>
+	<script>
+		function myStyle()
+		{
+			document.getElementById("style1").style.fontSize="25px";
+			document.getElementById("style1").style.color="blue";
+			document.getElementById("style1").style.backgroundColor="yellow";
+			document.getElementById("style1").style.fontFamily="Courier New";
+		}
+
+	</script>
+	<button type="button" onclick="myStyle()">Click here</button>
+
+	<h3>Question 3</h3>
+	<script>
+		function cenyum(a)
+		{
+			var pic;
+			if (a==2)
+			{
+				pic="image/smiley.png"
+			}
+			else
+			{
+				pic="image/gummyyy.png"
+			}
+			document.getElementById('picture').src=pic;
+		}
+	</script>
+	<img src="image/smiley.png" width="100" height="100" id="picture">
+	<p>
+		<button type="button" onclick="cenyum(1)">gummy</button>
+		<button type="button" onclick="cenyum(2)">smiley</button>
+	</p>
+
+	<h3>Question 4</h3>
+	<p>Alert Box</p>
+
+	<script>
+		{
+			alert("“Assalamualaikum”. \n Selamat datang ke kelas IMS456 \n Semoga kita beroleh ilmu bermanfaat")
+		}
+	</script>
+
+	<h3>Question 5</h3>
+	<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7967.523431146697!2d101.70954934022653!3d3.157407537271824!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc37d72b9e0b7f%3A0x8b64cf7ceb365326!2sKLCC!5e0!3m2!1sen!2smy!4v1765115099047!5m2!1sen!2smy" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</body>
+</html>
